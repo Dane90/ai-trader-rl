@@ -1,0 +1,5 @@
+*.zip
+*.pyc
+ai_trader_rl.egg-info/
+*.csv
+results/

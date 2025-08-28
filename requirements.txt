@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.2
+gymnasium>=0.29
+stable-baselines3>=2.3.2
+torch>=2.3
+ccxt>=4.3.80
+pyyaml>=6.0
+python-dotenv>=1.0
+tqdm>=4.66
