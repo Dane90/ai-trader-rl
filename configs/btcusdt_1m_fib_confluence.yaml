@@ -1,0 +1,37 @@
+symbol: "BTC/USDT"
+timeframe: "1m"
+since: "2024-01-01T00:00:00Z"
+limit: 50000
+
+data:
+  save_csv: "data/btcusdt_1m.csv"
+  use_futures: true
+  fetch_funding: true
+
+# Environment parameters for the trading environment.  These mirror the RL
+# configuration file structure but are used here solely to supply values
+# to the rule‑based backtest.
+env:
+  window: 60          # lookback window for swing high/low
+  fee: 0.0005        # transaction cost (0.20%) per round trip (20 basis points)
+  slip_mult: 0.5
+  risk_c: 0.02
+  funding_c: 1.0
+  max_drawdown_stop: 0.20
+  action_mode: "discrete"
+
+# Backtest date range
+backtest:
+  start: "2024-05-01T00:00:00Z"
+  end: "2024-08-31T00:00:00Z"
+
+# Strategy hyperparameters for the Fibonacci confluence strategy.  You can
+# adjust these values to tune the performance.  The MA windows are specified
+# in bars (minutes).  RSI thresholds determine oversold/overbought levels.
+strategy:
+  ma_fast: 20
+  ma_slow: 50
+  rsi_buy: 40.0
+  rsi_sell: 60.0
+  extension_ratio: 1.618
+  stop_mult: 1.5

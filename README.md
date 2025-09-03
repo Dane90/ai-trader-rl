@@ -22,6 +22,8 @@ python -m ai_trader.train --config configs/btcusdt_1h_minervini.yaml
 ## 백테스트
 ```bash
 python -m ai_trader.backtest --config configs/btcusdt_1h_minervini.yaml
+python ai_trader/rule_based_backtest.py --config configs/btcusdt_1m_scalping.yaml
+
 ```
 
 ## 페이퍼/라이브 트레이딩
